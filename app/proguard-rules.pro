@@ -1,0 +1,2 @@
+-keep class com.fittrackpro.app.data.db.** { *; }
+-dontwarn kotlin.reflect.**
